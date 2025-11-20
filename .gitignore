@@ -1,0 +1,8 @@
+# D:\Python\.gitignore
+
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+dist/
+*.egg-info/
